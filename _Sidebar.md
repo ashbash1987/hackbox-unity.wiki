@@ -1,17 +1,12 @@
 ### Overview
-[Home](/ashbash1987/hackbox-unity/wiki/)
-
-[Installation](/ashbash1987/hackbox-unity/wiki/Installation)
+1. [Home](/ashbash1987/hackbox-unity/wiki/)
+2. [Installation](/ashbash1987/hackbox-unity/wiki/Installation)
 
 ***
 
 ### Walkthrough
-[Terminology](/ashbash1987/hackbox-unity/wiki/Terminology)
-
-[Themes](/ashbash1987/hackbox-unity/wiki/Themes)
-
-[Presets](/ashbash1987/hackbox-unity/wiki/Presets)
-
-[States](/ashbash1987/hackbox-unity/wiki/States)
-
-[Editing States from Code](/ashbash1987/hackbox-unity/wiki/Editing-States-from-Code)
+1. [Terminology](/ashbash1987/hackbox-unity/wiki/Terminology)
+2. [Themes](/ashbash1987/hackbox-unity/wiki/Themes)
+3. [Presets](/ashbash1987/hackbox-unity/wiki/Presets)
+4. [States](/ashbash1987/hackbox-unity/wiki/States)
+5. [Editing States from Code](/ashbash1987/hackbox-unity/wiki/Editing-States-from-Code)

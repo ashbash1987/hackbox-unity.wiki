@@ -2,8 +2,6 @@
 1. [Home](/ashbash1987/hackbox-unity/wiki/)
 2. [Installation](/ashbash1987/hackbox-unity/wiki/Installation)
 
-***
-
 # Walkthrough
 1. [Terminology](/ashbash1987/hackbox-unity/wiki/Terminology)
 2. [Themes](/ashbash1987/hackbox-unity/wiki/Themes)

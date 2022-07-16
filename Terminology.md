@@ -11,7 +11,7 @@ A ***member*** is any individual client that connects to a room. You can think o
 A ***state*** is an object held by each member that describes their current situation in the game. It can describe various properties about the member, but more importantly, it controls how each member sees and interacts with the room. A state has many parts to it, including ***theme***, ***presets***, and ***ui***.
 
 # Theme
-***Theme*** describes the basic theming of the member's screen. It can define the default background colors and text colors of the Header and Main sections of the ***UI***.
+A ***theme*** describes the basic theming of a member's screen. It can define the default background colors and text colors of the Header and Main sections of the ***UI***.
 
 # Preset
 A ***preset*** is a configuration of a ***component*** type with a set of properties or parameters. They are useful for defining common visual setup for components without having to define them over and over again in the components themselves.

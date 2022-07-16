@@ -9,7 +9,7 @@ Installing as a git package means that as Hackbox.ca gets updated, they'll be av
 - In the prompt, enter `https://github.com/ashbash1987/hackbox-unity.git` and click _Add_.
 - You should then see Hackbox.ca listed as a package in your project.
 
-# Installing as a local Package
+# Installing as a local Package as a file reference
 - Download the [latest release](https://github.com/ashbash1987/hackbox-unity/archive/refs/heads/master.zip) and unzip the contents somewhere on your disk.
 - Then open your Unity project up, then go to the Package Manager (_Window_ → _Package Manager_).
 - Click the _+_ button in the top-left and then _Add package from disk..._.

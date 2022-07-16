@@ -29,4 +29,4 @@ To add parameters to a preset in the Inspector:
 
 ![image](https://user-images.githubusercontent.com/807467/179369820-91935c35-f597-4cbb-af5c-2419015d17ee.png)
 
-Go to the [Parameters Reference](/ashbash1987/hackbox-unity/wiki/Parameters) page to learn more about each parameter and how it controls the appearance or behaviour of the preset/component.
+Go to the [Parameters Reference](/ashbash1987/hackbox-unity/wiki/Parameters-Reference) page to learn more about each parameter and how it controls the appearance or behaviour of the preset/component.

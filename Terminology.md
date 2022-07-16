@@ -14,7 +14,7 @@ A ***state*** is an object held by each member that describes their current situ
 ***Theme*** describes the basic theming of the member's screen. It can define the default background colors and text colors of the Header and Main sections of the ***UI***.
 
 # "Preset"
-A ***Preset*** is a configuration of a ***component*** type with a set of properties or parameters. They are useful for defining common visual setup for components without having to define them over and over again in the components themselves.
+A ***preset*** is a configuration of a ***component*** type with a set of properties or parameters. They are useful for defining common visual setup for components without having to define them over and over again in the components themselves.
 
 # "UI"
 ***UI***, or User Interface, is the part of the state that describes how the user interacts with the room. It is split into two parts:
@@ -22,7 +22,7 @@ A ***Preset*** is a configuration of a ***component*** type with a set of proper
 - Main which describes how the main body of the member's screen is rendered
 
 # "Component"
-A ***Component*** is a UI element that the member can interact with. They are commonly defined from a ***preset*** first, and then additional specific properties or parameters of each component within the state can then be defined. Components can be any of these component types:
+A ***component*** is a UI element that the member can interact with. They are commonly defined from a ***preset*** first, and then additional specific properties or parameters of each component within the state can then be defined. Components can be any of these component types:
 - Text, for simple text display
 - TextInput, for text input
 - Buzzer, for basic buzzer interaction

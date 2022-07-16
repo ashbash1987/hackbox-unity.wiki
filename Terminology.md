@@ -19,7 +19,7 @@ A ***preset*** is a configuration of a ***component*** type with a set of proper
 # UI
 ***UI***, or User Interface, is the part of the state that describes how the user interacts with the room. It is split into two parts:
 - Header, which describes how the header on the member's screen is rendered, and
-- Main which describes how the main body of the member's screen is rendered
+- Main, which describes how the main body of the member's screen is rendered
 
 # Component
 A ***component*** is a UI element that the member can interact with. They are commonly defined from a ***preset*** first, and then additional specific properties or parameters of each component within the state can then be defined. Components can be any of these component types:

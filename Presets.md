@@ -1,3 +1,5 @@
+A ***preset*** is a configuration of a ***component*** type with a set of properties or parameters. They are useful for defining common visual setup for components without having to define them over and over again in the components themselves.
+
 # Creating a Preset Asset
 To create a preset asset, either go to *Assets* → *Create* → *Hackbox* → *Preset*, or right-click in the assets window, and go to *Create* → *Hackbox* → *Preset*, and then name the preset appropriately:
 

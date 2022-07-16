@@ -10,6 +10,6 @@
 5. [States](/ashbash1987/hackbox-unity/wiki/States)
 6. [Editing States from Code](/ashbash1987/hackbox-unity/wiki/Editing-States-from-Code)
 
-#Reference
+# Reference
 1. [Component Types](/ashbash1987/hackbox-unity/wiki/Component-Types)
 2. [Parameters](/ashbash1987/hackbox-unity/wiki/Parameters)

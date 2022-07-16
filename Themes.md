@@ -1,3 +1,5 @@
+A ***theme*** describes the basic theming of a member's screen. It can define the default background colors and text colors of the Header and Main sections of the ***UI***.
+
 # Creating a Theme Asset
 To create a theme asset, either go to *Assets* → *Create* → *Hackbox* → *Theme*, or right-click in the assets window, and go to *Create* → *Hackbox* → *Theme*, and then name the theme appropriately:
 

@@ -1,4 +1,4 @@
-To join into a room from Unity, create a GameObject with a **Host***(Hackbox.Host) component on it. When you enter play mode with that, the host component will attempt to connect to Hackbox.ca, and if successful, you should see the following in the Console window:
+To join into a room from Unity, create a GameObject with a **Host**(Hackbox.Host) component on it. When you enter play mode with that, the host component will attempt to connect to Hackbox.ca, and if successful, you should see the following in the Console window:
 
 ![Console log indicating successful connection to Hackbox](https://user-images.githubusercontent.com/807467/179363080-20f8da7d-663f-4168-9504-0396292711f2.png)
 

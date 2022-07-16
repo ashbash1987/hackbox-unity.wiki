@@ -29,3 +29,9 @@ Hackbox.UIComponent newComponent = new Hackbox.UIComponent()
 newComponent.SetParameterValue<Color>("textColor", Color.red);
 state.Components.Add(newComponent);
 ```
+
+# Applying States to Members
+To apply the state to members, you can do any of the following:
+- Apply to a specific member with `Host.UpdateMemberState(state)`,
+- Apply to multiple members with `Host.UpdateMemberStates(members, state)`, or
+- Apply to all members with `Host.UpdateAllMemberStates(state)`

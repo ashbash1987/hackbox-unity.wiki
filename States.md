@@ -14,7 +14,7 @@ Parameters in the parameter list of each component will **add**/**override** the
 # Creating a State in code
 To create a State object, use `new Hackbox.State()`, and then configure the properties and parameters of the state, for example:
 ```cs
-Hackbox.State state = new Hackbox.State() { state.Theme = someTheme; }
+Hackbox.State state = new Hackbox.State() { Theme = someTheme; }
 
 //Example of header parameter changes
 state.SetHeaderText("Some header text");

@@ -1,1 +1,1 @@
-<p align=center><a href=https://hackbox.ca/>Play on Hackbox.ca</a> | <a href=https://host.hackbox.ca/>Host on Hackbox.ca</a></p>
+<p align=center><a href=https://hackbox.ca/>Play on Hackbox.ca</a>

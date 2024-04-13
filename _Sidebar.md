@@ -9,7 +9,7 @@
 3. [Presets](/ashbash1987/hackbox-unity/wiki/Presets)
 4. [States](/ashbash1987/hackbox-unity/wiki/States)
 5. [Editing States from Code](/ashbash1987/hackbox-unity/wiki/Editing-States-from-Code)
-6. [Receiving Messages](/ashbash1987/hackbox-unity/wiki/Receiving-Messages)
+6. [Receiving Events](/ashbash1987/hackbox-unity/wiki/Receiving-Events)
 
 # Walkthrough
 

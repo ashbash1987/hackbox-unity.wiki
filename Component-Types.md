@@ -47,8 +47,24 @@ A text input component.
 A simple buzzer touch button component.
 
 ## Parameters
+| Name | Type | Description | Default |
+| ---- | ---- | ----------- | ------- |
+| **event** | `string` | The name of the event raised by the component on pressing the buzzer. | `"buzz"` |
+| **label** | `string` | The text displayed in the component. | `"BUZZ"` |
 
 ## Style Parameters
+| Name | Type | Description | Default |
+| ---- | ---- | ----------- | ------- |
+| **align** | `string` | The alignment of the component (text alignment & content justification). See [text-align](https://developer.mozilla.org/en-US/docs/Web/CSS/text-align) & [justify-content](https://developer.mozilla.org/en-US/docs/Web/CSS/justify-content). | `"center"` |
+| **background** | `string` | The background of the component. See [background](https://developer.mozilla.org/en-US/docs/Web/CSS/background). | `"white"` |
+| **border** | `string` | The border of the component. See [border](https://developer.mozilla.org/en-US/docs/Web/CSS/border). | `"4px solid black"` |
+| **color** | `UnityEngine.Color` | The color of the text displayed in the component. | `Color.black` |
+| **fontFamily** | `string` | The font family of the text displayed in the component. See [font-family](https://developer.mozilla.org/en-US/docs/Web/CSS/font-family). Ensure appropriate font families are defined in the theme. | `""` |
+| **fontSize** | `string` | The size of the font of the text displayed in the component. See [font-size](https://developer.mozilla.org/en-US/docs/Web/CSS/font-size). | `"70px"` |
+| **height** | `string` | The height of the component. See [height](https://developer.mozilla.org/en-US/docs/Web/CSS/height). | `"300px"` |
+| **radius** | `string` | The curving radius of the border of the component. See [border-radius](https://developer.mozilla.org/en-US/docs/Web/CSS/border-radius). | `"70px"` |
+| **shadow** | `string` | The shadow effect of the component. See [box-shadow](https://developer.mozilla.org/en-US/docs/Web/CSS/box-shadow). | `"5px 5px #000000"` |
+| **hover** | `ParameterList` | The styling of the component when hovered over. | `new ParameterList()` |
 
 # Button
 A touch button component.

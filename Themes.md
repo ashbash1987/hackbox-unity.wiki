@@ -7,7 +7,7 @@ To create a theme asset, either go to *Assets* → *Create* → *Hackbox* → *T
 
 You can then edit the properties of the theme by selecting it in the assets and viewing the properties in the Inspector:
 
-![image](https://user-images.githubusercontent.com/807467/179369219-08a1be15-e3a6-4122-887c-50118b915e77.png)
+![image](https://github.com/ashbash1987/hackbox-unity/assets/807467/60bb2bfd-87ed-469b-866e-94a951583e63)
 
 # Creating a Theme in code
 To create a theme in code, use [`ScriptableObject.CreateInstance`](https://docs.unity3d.com/ScriptReference/ScriptableObject.html) and then tweak the properties like so:

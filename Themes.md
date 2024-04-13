@@ -10,9 +10,9 @@ You can then edit the properties of the theme by selecting it in the assets and 
 ![image](https://github.com/ashbash1987/hackbox-unity/assets/807467/60bb2bfd-87ed-469b-866e-94a951583e63)
 
 # Creating a Theme in code
-To create a theme in code, use [`ScriptableObject.CreateInstance`](https://docs.unity3d.com/ScriptReference/ScriptableObject.html) and then tweak the properties like so:
+To create a theme in code:
 ```cs
-Hackbox.UI.Theme theme = ScriptableObject.CreateInstance<Hackbox.UI.Theme>();
+Hackbox.UI.Theme theme = Hackbox.UI.Theme.Create("myTheme");
 theme.HeaderColor = Color.white;
 theme.HeaderBackground = "#000000";
 theme.MainColor = Color.black;

@@ -33,9 +33,9 @@ To add parameters to a preset in the Inspector:
 ![image](https://user-images.githubusercontent.com/807467/179369820-91935c35-f597-4cbb-af5c-2419015d17ee.png)
 
 # Creating a Preset in code
-To create a preset in code, use [ScriptableObject.CreateInstance](https://docs.unity3d.com/ScriptReference/ScriptableObject.html) and then tweak the properties like so:
+To create a preset in code:
 ```cs
-Hackbox.UI.Preset preset = ScriptableObject.CreateInstance<Hackbox.UI.Preset>();
+Hackbox.UI.Preset preset = Hackbox.UI.Preset.Create("myPreset", Hackbox.UI.Preset.PresetType.Text);
 preset.Add("color", Color.white);
 preset.Add("background", "#000000");
 preset.Add("text", "Hello world!");

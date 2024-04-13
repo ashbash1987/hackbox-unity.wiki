@@ -73,7 +73,7 @@ A touch button component.
 | Name | Type | Description | Default |
 | ---- | ---- | ----------- | ------- |
 | **event** | `string` | The name of the event raised by the component on pressing the button. | `"buzz"` |
-| **label** | `string` | The text displayed in the component. | `"A: 42"` |
+| **label** | `string` | The text displayed in the component. Can use markdown to style the text further. | `"A: 42"` |
 | **keys** | `string[]` | The set of keyboard keys that can be pressed as a keyboard shortcut to press this button. See [KeyboardEvent.key](https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/key) for more information. | `[]` |
 | **value** | `string` | The value of the event raised by the component on pressing the button. | `A` |
 
@@ -125,7 +125,7 @@ A component of multiple touch buttons offered as a set of choices.
 ## Choice Parameters
 | Name | Type | Description | Default |
 | ---- | ---- | ----------- | ------- |
-| **label** | `string` | The text displayed in this choice. | `""` |
+| **label** | `string` | The text displayed in this choice. Can use markdown to style the text further. | `""` |
 | **value** | `string` | The value of the event raised by the component on pressing this choice, or having this choice selected in a multiSelect submission. | `""` |
 | **keys** | `string[]` | The set of keyboard keys that can be pressed as a keyboard shortcut to press this button. See [KeyboardEvent.key](https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/key) for more information. | `[]` |
 | **style** | `ParameterList` | The style properties for this choice. | `new ParameterList()` |

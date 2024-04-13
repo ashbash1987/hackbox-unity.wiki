@@ -96,8 +96,54 @@ A touch button component.
 A component of multiple touch buttons offered as a set of choices.
 
 ## Parameters
+| Name | Type | Description | Default |
+| ---- | ---- | ----------- | ------- |
+| **choices** | `List<ChoicesParameter>.Choice` | The set of choices displayed in the component. | `new List<ChoicesParameter.Choice>()` |
+| **event** | `string` | The name of the event raised by the component on submitting a choice. | `"buzz"` |
+| **multiSelect** | `bool` | If true, then the member will be able to select multiple choices, and a Submit button is added to the layout. | `false` |
+| **submit** | `ParameterList` | The properties for the submit button; used when **multiSelect** is set to true. | `new ParameterList()` |
 
 ## Style Parameters
+| Name | Type | Description | Default |
+| ---- | ---- | ----------- | ------- |
+| **align** | `string` | The alignment of the component (text alignment & content justification). See [text-align](https://developer.mozilla.org/en-US/docs/Web/CSS/text-align) & [justify-content](https://developer.mozilla.org/en-US/docs/Web/CSS/justify-content). | `"center"` |
+| **background** | `string` | The background of the component. See [background](https://developer.mozilla.org/en-US/docs/Web/CSS/background). | `"white"` |
+| **border** | `string` | The border of the component. See [border](https://developer.mozilla.org/en-US/docs/Web/CSS/border). | `"4px solid black"` |
+| **borderRadius** | `string` | The curving radius of the border of the component. See [border-radius](https://developer.mozilla.org/en-US/docs/Web/CSS/border-radius). | `"10px"` |
+| **color** | `UnityEngine.Color` | The color of the text displayed in the component. | `Color.black` |
+| **fontFamily** | `string` | The font family of the text displayed in the component. See [font-family](https://developer.mozilla.org/en-US/docs/Web/CSS/font-family). Ensure appropriate font families are defined in the theme. | `"sans-serif"` |
+| **fontSize** | `string` | The size of the font of the text displayed in the component. See [font-size](https://developer.mozilla.org/en-US/docs/Web/CSS/font-size). | `"16px"` |
+| **grid** | `bool` | If true, will display the choices in a 2D grid instead of just a vertical stack. | `false` |
+| **gridColumns** | `int` | If **grid** is true, the number of columns for the grid of choices. | `2` |
+| **gridGap** | `string` | If **grid** is true, the gap between each of the choices in the grid. See [grid-gap / gap](https://developer.mozilla.org/en-US/docs/Web/CSS/gap). | `"10px"` |
+| **gridRowHeight** | `string` | If **grid** is true, the height of a row in the grid of choices. See [grid-auto-rows](https://developer.mozilla.org/en-US/docs/Web/CSS/grid-auto-rows). | `"1fr"` |
+| **margin** | `string` | The margin outside of the component. See [margin](https://developer.mozilla.org/en-US/docs/Web/CSS/margin). | `"10px 0px"` |
+| **padding** | `string` | The padding inside of the component. See [padding](https://developer.mozilla.org/en-US/docs/Web/CSS/padding). | `"10px"` |
+| **width** | `string` | The width of the component. See [width](https://developer.mozilla.org/en-US/docs/Web/CSS/width). | `"auto"` |
+| **hover** | `ParameterList` | The styling of the component when hovered over. | `new ParameterList()` |
+
+## Choice Parameters
+| Name | Type | Description | Default |
+| ---- | ---- | ----------- | ------- |
+| **label** | `string` | The text displayed in this choice. | `""` |
+| **value** | `string` | The value of the event raised by the component on pressing this choice, or having this choice selected in a multiSelect submission. | `""` |
+| **keys** | `string[]` | The set of keyboard keys that can be pressed as a keyboard shortcut to press this button. See [KeyboardEvent.key](https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/key) for more information. | `[]` |
+| **style** | `ParameterList` | The style properties for this choice. | `new ParameterList()` |
+
+## Choice Style Parameters
+| Name | Type | Description | Default |
+| ---- | ---- | ----------- | ------- |
+| **align** | `string` | The alignment of the component (text alignment & content justification). See [text-align](https://developer.mozilla.org/en-US/docs/Web/CSS/text-align) & [justify-content](https://developer.mozilla.org/en-US/docs/Web/CSS/justify-content). | `"center"` |
+| **background** | `string` | The background of the component. See [background](https://developer.mozilla.org/en-US/docs/Web/CSS/background). | `"white"` |
+| **border** | `string` | The border of the component. See [border](https://developer.mozilla.org/en-US/docs/Web/CSS/border). | `"4px solid black"` |
+| **borderRadius** | `string` | The curving radius of the border of the component. See [border-radius](https://developer.mozilla.org/en-US/docs/Web/CSS/border-radius). | `"10px"` |
+| **color** | `UnityEngine.Color` | The color of the text displayed in the component. | `Color.black` |
+| **fontFamily** | `string` | The font family of the text displayed in the component. See [font-family](https://developer.mozilla.org/en-US/docs/Web/CSS/font-family). Ensure appropriate font families are defined in the theme. | `"sans-serif"` |
+| **fontSize** | `string` | The size of the font of the text displayed in the component. See [font-size](https://developer.mozilla.org/en-US/docs/Web/CSS/font-size). | `"16px"` |
+| **margin** | `string` | The margin outside of the component. See [margin](https://developer.mozilla.org/en-US/docs/Web/CSS/margin). | `"10px 0px"` |
+| **padding** | `string` | The padding inside of the component. See [padding](https://developer.mozilla.org/en-US/docs/Web/CSS/padding). | `"10px"` |
+| **width** | `string` | The width of the component. See [width](https://developer.mozilla.org/en-US/docs/Web/CSS/width). | `"auto"` |
+| **hover** | `ParameterList` | The styling of the component when hovered over. | `new ParameterList()` |
 
 # Range
 A numerical input component with slider.

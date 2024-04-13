@@ -32,4 +32,29 @@ To add parameters to a preset in the Inspector:
 
 ![image](https://user-images.githubusercontent.com/807467/179369820-91935c35-f597-4cbb-af5c-2419015d17ee.png)
 
+# Creating a Preset in code
+
+To create a theme in code, use [ScriptableObject.CreateInstance](https://docs.unity3d.com/ScriptReference/ScriptableObject.html) and then tweak the properties like so:
+```cs
+Hackbox.UI.Preset preset = ScriptableObject.CreateInstance<Hackbox.UI.Preset>();
+preset.Add("color", Color.white);
+preset.Add("background", "#000000");
+preset.Add("text", "Hello world!");
+```
+
+# Using a Preset
+To use a preset, you should specify it as the preset on a `UIComponent` entry within a `State` object. This can be done either by:
+
+- Setting the preset property in the Inspector:
+
+![image](https://github.com/ashbash1987/hackbox-unity/assets/807467/19fa94e0-6245-4206-b27b-47b0a0ed6ae0)
+
+- Setting `Preset` in code:
+
+```cs
+Hackbox.State someState;
+Hackbox.UI.UIComponent component = someState["someComponent"];
+component.Preset = myPreset;
+```
+
 Go to the [Parameters Reference](/ashbash1987/hackbox-unity/wiki/Parameters-Reference) page to learn more about each parameter and how it controls the appearance or behaviour of the preset/component.

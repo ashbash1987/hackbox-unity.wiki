@@ -57,4 +57,5 @@ Hackbox.UI.UIComponent component = someState["someComponent"];
 component.Preset = myPreset;
 ```
 
+# Parameters
 Go to the [Parameters Reference](/ashbash1987/hackbox-unity/wiki/Parameters-Reference) page to learn more about each parameter and how it controls the appearance or behaviour of the preset/component.

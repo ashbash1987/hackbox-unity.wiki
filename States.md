@@ -12,22 +12,23 @@ Then edit the theme of the state by dropping in a theme asset object on the Them
 Parameters in the parameter list of each component will **add**/**override** the parameters specified in the preset that it derives from.
 
 # Creating a State in code
-To create a State object, use `new Hackbox.State()`, and then configure the properties and parameters of the state, for example:
+To create and configure a State object:
 ```cs
-Hackbox.State state = new Hackbox.State() { Theme = someTheme };
+Hackbox.State someState = State.Create(myTheme);
+someState.HeaderText = "Some header text";
+someState.HeaderBackground = "#ffffff";
 
-//Example of header parameter changes
-state.SetHeaderText("Some header text");
-state.SetHeaderParameter("backgroundColor", Color.white);
-
-//Example of adding a component
-Hackbox.UIComponent newComponent = new Hackbox.UIComponent()
+Hackbox.UI.UIComponent component = Hackbox.UI.UIComponent.Create("myComponent", myPreset);
+someState.Add(component);
+```
+Or with some more modern C# language features:
+```cs
+State newState = new(myTheme)
 {
-    Name = "Some component name",
-    Preset = somePreset,    
+    HeaderText = "Some header text",
+    HeaderBackground = "#ffffff",
+    ["myComponent"] = Hackbox.UI.UIComponent.Create(myPreset)
 };
-newComponent.SetParameterValue<Color>("textColor", Color.red);
-state.Components.Add(newComponent);
 ```
 
 # Applying States to Members

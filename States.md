@@ -27,7 +27,7 @@ State newState = new(myTheme)
 {
     HeaderText = "Some header text",
     HeaderBackground = "#ffffff",
-    ["myComponent"] = Hackbox.UI.UIComponent.Create(myPreset)
+    ["myComponent"] = new(myPreset)
 };
 ```
 

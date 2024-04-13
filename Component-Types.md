@@ -149,5 +149,23 @@ A component of multiple touch buttons offered as a set of choices.
 A numerical input component with slider.
 
 ## Parameters
+| Name | Type | Description | Default |
+| ---- | ---- | ----------- | ------- |
+| **event** | `string` | The name of the event raised by the component on sending a number input from the member. | `"buzz"` |
+| **max** | `int` | The maximum value of the slider and number input. | `100` |
+| **min** | `int` | The minimum value of the slider and number input. | `0` |
+| **step** | `int` | The step increment of the slide and number input. | `1` |
 
 ## Style Parameters
+| Name | Type | Description | Default |
+| ---- | ---- | ----------- | ------- |
+| **align** | `string` | The alignment of the component (text alignment & content justification). See [text-align](https://developer.mozilla.org/en-US/docs/Web/CSS/text-align) & [justify-content](https://developer.mozilla.org/en-US/docs/Web/CSS/justify-content). | `"center"` |
+| **background** | `string` | The background of the component. See [background](https://developer.mozilla.org/en-US/docs/Web/CSS/background). | `"white"` |
+| **border** | `string` | The border of the component. See [border](https://developer.mozilla.org/en-US/docs/Web/CSS/border). | `"2px solid black"` |
+| **borderRadius** | `string` | The curving radius of the border of the component. See [border-radius](https://developer.mozilla.org/en-US/docs/Web/CSS/border-radius). | `"0px"` |
+| **color** | `UnityEngine.Color` | The color of the text displayed in the component. | `Color.black` |
+| **fontFamily** | `string` | The font family of the text displayed in the component. See [font-family](https://developer.mozilla.org/en-US/docs/Web/CSS/font-family). Ensure appropriate font families are defined in the theme. | `"sans-serif"` |
+| **fontSize** | `string` | The size of the font of the text displayed in the component. See [font-size](https://developer.mozilla.org/en-US/docs/Web/CSS/font-size). | `"30px"` |
+| **margin** | `string` | The margin outside of the component. See [margin](https://developer.mozilla.org/en-US/docs/Web/CSS/margin). | `"10px 0px"` |
+| **padding** | `string` | The padding inside of the component. See [padding](https://developer.mozilla.org/en-US/docs/Web/CSS/padding). | `"10px"` |
+| **width** | `string` | The width of the component. See [width](https://developer.mozilla.org/en-US/docs/Web/CSS/width). | `"100%"` |

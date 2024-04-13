@@ -1,4 +1,24 @@
-//TODO
+Here are some of the operations that you can apply to edit a state object.
+
+# Changing Theming
+```cs
+Hackbox.State someState;
+someState.Theme = newTheme;
+```
+
+# Changing Header
+```cs
+Hackbox.State someState;
+someState.HeaderText = "New header text";
+someState.HeaderBackground = "#ffffff";
+someState.HeaderColor = Color.black;
+```
+
+# Adding Components
+
+# Removing Components
+
+# Changing Component Parameters
 
 ```cs
 //Example of getting a component from a state

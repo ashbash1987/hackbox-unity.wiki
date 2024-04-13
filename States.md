@@ -30,7 +30,7 @@ State newState = new(myTheme)
     HeaderBackground = "#ffffff",
     ["myComponent"] = new(myPreset)
     {
-        { "text", new Hackbox.Parameters.StringParameter("Hello world!")
+        { "text", "Hello world!" }
     }
 };
 ```

@@ -1,7 +1,7 @@
 # Setup
 1. [Home](/ashbash1987/hackbox-unity/wiki/)
 2. [Installation](/ashbash1987/hackbox-unity/wiki/Installation)
-3. [Creating & Joining a Room](/ashbash1987/hackbox-unity/wiki/Creating-joining-a-Room)
+3. [Creating & Joining a Room](/ashbash1987/hackbox-unity/wiki/Creating-&-Joining-a-Room)
 
 # Overview
 1. [Terminology](/ashbash1987/hackbox-unity/wiki/Terminology)

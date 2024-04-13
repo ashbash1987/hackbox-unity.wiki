@@ -16,11 +16,12 @@ There are several different preset/component types to choose from, each exhibiti
 - **Buzzer**, simple buzzer button
 - **Button**, button
 - **Choices**, set of button options
+- **Range**, number/slider input
 
 Specify the type for the preset by editing it in the Inspector. More information about each type is available [here](/ashbash1987/hackbox-unity/wiki/Component-Types).
 
 ## Parameter List
-There are many parameters you can adjust on a preset to give them a specific appearance and behaviour, such as `textColor`, `backgroundColor`, `text`, `event`, `value`, etc.
+There are many parameters you can adjust on a preset to give them a specific appearance and behaviour, such as `color`, `background`, `text`, `event`, `value`, etc.
 
 To add parameters to a preset in the Inspector:
 - Select the parameter to add in the dropdown then hit the ***+*** button to insert it into the parameter list box

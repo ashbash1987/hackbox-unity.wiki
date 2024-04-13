@@ -7,7 +7,7 @@ To create a preset asset, either go to *Assets* → *Create* → *Hackbox* → *
 
 You can then edit the properties of the preset by selecting it in the assets and viewing the properties in the Inspector:
 
-![image](https://user-images.githubusercontent.com/807467/179369568-79c37f9c-7b16-4388-9516-85c7bfe196fa.png)
+![image](https://github.com/ashbash1987/hackbox-unity/assets/807467/6127d410-47d4-4645-9b66-1af5da949aaf)
 
 ## Type
 There are several different preset/component types to choose from, each exhibiting different visual behaviour. The types available are:

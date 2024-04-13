@@ -19,6 +19,7 @@ someState.HeaderText = "Some header text";
 someState.HeaderBackground = "#ffffff";
 
 Hackbox.UI.UIComponent component = Hackbox.UI.UIComponent.Create("myComponent", myPreset);
+component.Add("text", "Hello world!");
 someState.Add(component);
 ```
 Or with some more modern C# language features:
@@ -28,6 +29,9 @@ State newState = new(myTheme)
     HeaderText = "Some header text",
     HeaderBackground = "#ffffff",
     ["myComponent"] = new(myPreset)
+    {
+        { "text", new Hackbox.Parameters.StringParameter("Hello world!")
+    }
 };
 ```
 

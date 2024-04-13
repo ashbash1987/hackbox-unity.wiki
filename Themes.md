@@ -19,6 +19,8 @@ Hackbox.UI.Theme theme = ScriptableObject.CreateInstance<Hackbox.UI.Theme>();
 theme.HeaderColor = Color.white;
 theme.HeaderBackground = "#000000";
 theme.MainColor = Color.black;
+
+//...
 ```
 
 # Using a Theme

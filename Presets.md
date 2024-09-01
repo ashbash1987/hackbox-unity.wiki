@@ -17,6 +17,7 @@ There are several different preset/component types to choose from, each exhibiti
 - **Button**, button
 - **Choices**, set of button options
 - **Range**, number/slider input
+- **Sort**, like Choices but is used to put the choice options into an order
 
 Specify the type for the preset by editing it in the Inspector. More information about each type is available [here](/ashbash1987/hackbox-unity/wiki/Component-Types).
 

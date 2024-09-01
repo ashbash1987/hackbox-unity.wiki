@@ -187,3 +187,9 @@ A numerical input component with slider.
 | **margin** | `string` | The margin outside of the component. See [margin](https://developer.mozilla.org/en-US/docs/Web/CSS/margin). | `"10px 0px"` |
 | **padding** | `string` | The padding inside of the component. See [padding](https://developer.mozilla.org/en-US/docs/Web/CSS/padding). | `"10px"` |
 | **width** | `string` | The width of the component. See [width](https://developer.mozilla.org/en-US/docs/Web/CSS/width). | `"100%"` |
+
+# Sort
+
+![image](https://github.com/ashbash1987/hackbox-unity/assets/807467/319deec2-01b1-4415-aa3b-e30988b7d2a1)
+
+A component of multiple touch buttons offered as a set of choices that need to be sorted or ordered in some way. Basically the same as **Choices**, but the interface works slightly differently.
